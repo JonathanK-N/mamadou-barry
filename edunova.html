@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>EduNova — Mamadou Barry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="project.css"/>
+  <style>
+    :root{--clr-accent:#3b82f6;--clr-accent-glow:rgba(59,130,246,.35)}
+    .feat-card:hover{border-color:rgba(59,130,246,.3)!important}
+    .feat-icon{background:rgba(59,130,246,.1)!important;border-color:rgba(59,130,246,.2)!important}
+    .proj-badge{background:rgba(59,130,246,.1)!important;border-color:rgba(59,130,246,.3)!important;color:var(--clr-accent)!important}
+    .btn-primary{background:linear-gradient(135deg,#3b82f6,#7c6fff)!important;box-shadow:0 0 25px rgba(59,130,246,.35)!important}
+    .meta-val.accent{color:var(--clr-accent)!important}
+    .more-card-type{color:var(--clr-accent)!important}
+    .footer-copy span{color:var(--clr-accent)!important}
+    .section-label{color:var(--clr-accent)!important}
+    .section-label::before{background:var(--clr-accent)!important}
+    ::-webkit-scrollbar-thumb{background:var(--clr-accent)}
+  </style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<div class="cursor-glow" id="cursor"></div>
+<div class="orb" style="width:600px;height:600px;background:#3b82f6;top:-200px;left:-200px;animation-delay:-1s"></div>
+<div class="orb" style="width:400px;height:400px;background:#7c6fff;bottom:-100px;right:-100px;animation-delay:-6s"></div>
+<nav class="back-nav">
+  <a href="index.html" class="back-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Retour au portfolio</a>
+  <span class="nav-logo">MB.</span>
+</nav>
+<section class="proj-hero">
+  <div class="hero-bg" id="heroBg" style="background-image:url('https://images.unsplash.com/photo-1568585219057-9206080e6c74?w=1600&h=900&fit=crop&auto=format&q=80')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="proj-badge">EdTech</div>
+    <h1 class="proj-title">EduNova<br><span class="grad">Plateforme E-Learning</span></h1>
+    <p class="proj-tagline">Apprendre sans frontières, progresser sans limites — en partenariat avec l'Université de Sherbrooke.</p>
+    <div class="proj-hero-actions">
+      <a href="https://github.com/mamadoubarry/edunova" target="_blank" rel="noopener" class="btn-primary">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"/>Voir le code
+      </a>
+      <a href="#" class="btn-outline"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>Voir la démo</a>
+    </div>
+  </div>
+</section>
+<section class="proj-meta">
+  <div class="container"><div class="meta-grid">
+    <div class="meta-item reveal"><div class="meta-label">Durée</div><div class="meta-val">5 mois</div></div>
+    <div class="meta-item reveal" style="transition-delay:.08s"><div class="meta-label">Équipe</div><div class="meta-val">3 développeurs</div></div>
+    <div class="meta-item reveal" style="transition-delay:.16s"><div class="meta-label">Partenaire</div><div class="meta-val">Univ. de Sherbrooke</div></div>
+    <div class="meta-item reveal" style="transition-delay:.24s"><div class="meta-label">Statut</div><div class="meta-val accent">En production ✓</div></div>
+    <div class="meta-item reveal" style="transition-delay:.32s"><div class="meta-label">Étudiants</div><div class="meta-val">1 200+</div></div>
+  </div></div>
+</section>
+<section class="proj-about">
+  <div class="container"><div class="about-grid">
+    <div class="about-text reveal-left">
+      <div class="section-label">À propos du projet</div>
+      <h2>LMS moderne pour <span class="grad">l'université du futur</span></h2>
+      <p>EduNova est un <strong>Learning Management System</strong> moderne développé en partenariat avec l'<strong>Université de Sherbrooke</strong>. Il facilite l'enseignement à distance avec des outils interactifs de pointe pour les instructeurs et les étudiants.</p>
+      <p>Le backend <strong>Django REST</strong> gère l'API principale, tandis que <strong>Celery</strong> avec <strong>Redis</strong> traite les tâches asynchrones (génération de certificats, envois d'emails, transcription vidéo). Les vidéos sont stockées sur <strong>AWS S3</strong> avec CloudFront pour le streaming adaptatif.</p>
+      <p>Le système de <strong>gamification</strong> (points, badges, classements) augmente l'engagement de 35% selon les métriques post-déploiement. Un tableau de bord analytics détaillé aide les instructeurs à identifier les étudiants en difficulté.</p>
+    </div>
+    <div class="reveal-right"><div class="tech-card"><h3>Stack Technique</h3><div class="tech-items">
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" style="filter:invert(1)" alt="Next.js"/>Next.js</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django"/>Django</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"/>Python</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/>PostgreSQL</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" style="filter:brightness(0) invert(1)" alt="AWS"/>AWS S3</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis"/>Redis</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"/>Docker</span>
+    </div></div></div>
+  </div></div>
+</section>
+<section class="proj-features">
+  <div class="container">
+    <div class="features-header reveal"><div class="section-label">Fonctionnalités</div><h2>Ce que <span class="grad">EduNova</span> offre</h2></div>
+    <div class="features-grid">
+      <div class="feat-card reveal" style="transition-delay:.05s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><div class="feat-title">Cours vidéo adaptatifs</div><div class="feat-desc">Streaming HLS adaptatif via AWS CloudFront, sous-titres automatiques, chapitrage et lecture à vitesse variable.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.1s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div><div class="feat-title">Quiz interactifs</div><div class="feat-desc">QCM, questions ouvertes, glisser-déposer, correction automatique avec feedback instantané et révision des erreurs.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.15s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div><div class="feat-title">Certificats automatisés</div><div class="feat-desc">Génération PDF automatique à la complétion, vérification par QR code, intégration LinkedIn en un clic.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.2s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><div class="feat-title">Analytics instructeur</div><div class="feat-desc">Taux de complétion, temps passé par leçon, identification des points bloquants et alertes étudiants en difficulté.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.25s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><div class="feat-title">Forum de discussion</div><div class="feat-desc">Forum structuré par cours et leçon, votes, réponses d'experts, search full-text et notifications ciblées.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.3s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></div><div class="feat-title">Gamification</div><div class="feat-desc">Système de points XP, badges de compétences, classements hebdomadaires et défis entre étudiants.</div></div>
+    </div>
+  </div>
+</section>
+<section class="proj-screenshots">
+  <div class="container">
+    <div class="screenshots-header reveal"><div class="section-label">Aperçus</div><h2>Visuels du <span class="grad">projet</span></h2></div>
+    <div class="screenshots-grid">
+      <div class="screenshot-item reveal"><img src="https://images.unsplash.com/photo-1568585219057-9206080e6c74?w=1200&h=650&fit=crop&auto=format&q=80" alt="EduNova Learning"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.1s"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700&h=400&fit=crop&auto=format&q=80" alt="Education"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.2s"><img src="https://images.unsplash.com/photo-1758687126499-9ff30d1c5762?w=700&h=400&fit=crop&auto=format&q=80" alt="E-Learning"/></div>
+    </div>
+  </div>
+</section>
+<section class="proj-more">
+  <div class="container">
+    <h2 class="reveal">Autres <span class="grad">projets</span></h2>
+    <div class="more-grid">
+      <a href="shopflow.html" class="more-card reveal" style="transition-delay:.05s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">E-Commerce</div><div class="more-card-title">ShopFlow — E-Commerce</div></div></a>
+      <a href="taskforge.html" class="more-card reveal" style="transition-delay:.1s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">SaaS</div><div class="more-card-title">TaskForge — Gestion projets</div></div></a>
+      <a href="cognito-ai.html" class="more-card reveal" style="transition-delay:.15s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">IA</div><div class="more-card-title">Cognito AI — Générateur IA</div></div></a>
+    </div>
+  </div>
+</section>
+<footer><div class="container"><div class="footer-inner"><div class="footer-copy">© 2024 <span>Mamadou Barry</span> — EduNova</div><a href="index.html" class="nav-logo" style="font-size:.95rem">MB.</a></div></div></footer>
+<script src="project.js"></script>
+</body>
+</html>

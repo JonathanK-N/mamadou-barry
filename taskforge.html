@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>TaskForge — Mamadou Barry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="project.css"/>
+  <style>:root{--clr-accent:#00e5ff;--clr-accent-glow:rgba(0,229,255,.3)}.feat-card:hover{border-color:rgba(0,229,255,.3)!important}.feat-icon{background:rgba(0,229,255,.1)!important;border-color:rgba(0,229,255,.2)!important}.feat-icon svg{stroke:var(--clr-accent)!important}.proj-badge{background:rgba(0,229,255,.12)!important;border-color:rgba(0,229,255,.3)!important;color:var(--clr-accent)!important}.section-label::before{background:var(--clr-accent)!important}.btn-primary{background:linear-gradient(135deg,var(--clr-accent),#7c6fff)!important;box-shadow:0 0 25px rgba(0,229,255,.3)!important}</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<div class="cursor-glow" id="cursor"></div>
+<div class="orb" style="width:600px;height:600px;background:#00e5ff;top:-200px;right:-200px;animation-delay:-3s"></div>
+<div class="orb" style="width:400px;height:400px;background:#7c6fff;bottom:-100px;left:-100px;animation-delay:-7s"></div>
+<nav class="back-nav">
+  <a href="index.html" class="back-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Retour au portfolio</a>
+  <span class="nav-logo">MB.</span>
+</nav>
+<section class="proj-hero">
+  <div class="hero-bg" id="heroBg" style="background-image:url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&h=900&fit=crop&auto=format&q=80')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="proj-badge">SaaS</div>
+    <h1 class="proj-title">TaskForge<br><span class="grad">Gestion de Projets SaaS</span></h1>
+    <p class="proj-tagline">Collaborez, organisez, livrez — tout au même endroit, en temps réel.</p>
+    <div class="proj-hero-actions">
+      <a href="https://github.com/mamadoubarry/taskforge" target="_blank" rel="noopener" class="btn-primary">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"/>Voir le code
+      </a>
+      <a href="#" class="btn-outline"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>Voir la démo</a>
+    </div>
+  </div>
+</section>
+<section class="proj-meta">
+  <div class="container"><div class="meta-grid">
+    <div class="meta-item reveal"><div class="meta-label">Durée</div><div class="meta-val">4 mois</div></div>
+    <div class="meta-item reveal" style="transition-delay:.08s"><div class="meta-label">Équipe</div><div class="meta-val">3 développeurs</div></div>
+    <div class="meta-item reveal" style="transition-delay:.16s"><div class="meta-label">Rôle</div><div class="meta-val">Full Stack Dev</div></div>
+    <div class="meta-item reveal" style="transition-delay:.24s"><div class="meta-label">Statut</div><div class="meta-val accent">En production ✓</div></div>
+    <div class="meta-item reveal" style="transition-delay:.32s"><div class="meta-label">Clients</div><div class="meta-val">2 entreprises</div></div>
+  </div></div>
+</section>
+<section class="proj-about">
+  <div class="container"><div class="about-grid">
+    <div class="about-text reveal-left">
+      <div class="section-label">À propos du projet</div>
+      <h2>Un outil SaaS <span class="grad">collaboratif</span> inspiré de Linear</h2>
+      <p>TaskForge est un outil de gestion de projets en mode SaaS conçu pour les équipes tech. Inspiré de <strong>Linear</strong> et <strong>Notion</strong>, il combine un Kanban fluide, un suivi du temps précis et des analytics puissants pour aider les équipes à livrer plus vite.</p>
+      <p>L'architecture repose sur <strong>NestJS</strong> avec une API <strong>GraphQL</strong>, déployée sur <strong>Google Cloud Run</strong> avec auto-scaling automatique selon la charge. Les événements en temps réel sont gérés via <strong>GCP Pub/Sub</strong>.</p>
+      <p>L'intégration <strong>Slack</strong> et <strong>GitHub</strong> permet de recevoir des notifications contextuelles et de lier les commits aux tâches directement depuis l'interface.</p>
+    </div>
+    <div class="reveal-right"><div class="tech-card"><h3>Stack Technique</h3><div class="tech-items">
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"/>React</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL"/>GraphQL</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="GCP"/>GCP</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis"/>Redis</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/>PostgreSQL</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"/>Docker</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TS"/>TypeScript</span>
+    </div></div></div>
+  </div></div>
+</section>
+<section class="proj-features">
+  <div class="container">
+    <div class="features-header reveal"><div class="section-label">Fonctionnalités</div><h2>Ce que <span class="grad">TaskForge</span> permet</h2></div>
+    <div class="features-grid">
+      <div class="feat-card reveal" style="transition-delay:.05s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><div class="feat-title">Kanban drag &amp; drop</div><div class="feat-desc">Tableau Kanban fluide avec glisser-déposer, colonnes personnalisables et swimlanes par équipe ou sprint.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.1s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="feat-title">Suivi du temps</div><div class="feat-desc">Timer intégré par tâche, rapports hebdomadaires automatiques et visualisation des heures par projet/membre.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.15s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><div class="feat-title">Analytics &amp; rapports</div><div class="feat-desc">Vélocité d'équipe, burndown charts, temps de cycle et taux de complétion exportables en PDF/CSV.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.2s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg></div><div class="feat-title">Intégration Slack &amp; GitHub</div><div class="feat-desc">Notifications contextuelles Slack, lien commits GitHub aux tâches et webhooks configurables.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.25s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><div class="feat-title">Commentaires &amp; mentions</div><div class="feat-desc">Fils de discussion par tâche, mentions @utilisateur, réactions emoji et historique des modifications.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.3s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div><div class="feat-title">Rôles &amp; permissions</div><div class="feat-desc">Gestion fine des accès : admin, manager, développeur, observateur — avec espaces privés et publics.</div></div>
+    </div>
+  </div>
+</section>
+<section class="proj-screenshots">
+  <div class="container">
+    <div class="screenshots-header reveal"><div class="section-label">Aperçus</div><h2>Visuels du <span class="grad">projet</span></h2></div>
+    <div class="screenshots-grid">
+      <div class="screenshot-item reveal"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=650&fit=crop&auto=format&q=80" alt="Dashboard"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.1s"><img src="https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=700&h=400&fit=crop&auto=format&q=80" alt="Analytics"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.2s"><img src="https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?w=700&h=400&fit=crop&auto=format&q=80" alt="Reports"/></div>
+    </div>
+  </div>
+</section>
+<section class="proj-more">
+  <div class="container">
+    <h2 class="reveal">Autres <span class="grad">projets</span></h2>
+    <div class="more-grid">
+      <a href="shopflow.html" class="more-card reveal" style="transition-delay:.05s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">E-Commerce</div><div class="more-card-title">ShopFlow — Plateforme E-Commerce</div></div></a>
+      <a href="chatpulse.html" class="more-card reveal" style="transition-delay:.1s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1556157382-4e063bb26661?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">Temps réel</div><div class="more-card-title">ChatPulse — Messagerie</div></div></a>
+      <a href="fintrack.html" class="more-card reveal" style="transition-delay:.15s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">Mobile</div><div class="more-card-title">FinTrack — Finance Mobile</div></div></a>
+    </div>
+  </div>
+</section>
+<footer><div class="container"><div class="footer-inner"><div class="footer-copy">© 2024 <span>Mamadou Barry</span> — TaskForge</div><a href="index.html" class="nav-logo" style="font-size:.95rem">MB.</a></div></div></footer>
+<script src="project.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Cognito AI — Mamadou Barry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="project.css"/>
+  <style>
+    :root{--clr-accent:#00ffb3;--clr-accent-glow:rgba(0,255,179,.3)}
+    .feat-card:hover{border-color:rgba(0,255,179,.3)!important}
+    .feat-icon{background:rgba(0,255,179,.08)!important;border-color:rgba(0,255,179,.2)!important}
+    .proj-badge{background:rgba(0,255,179,.1)!important;border-color:rgba(0,255,179,.3)!important;color:var(--clr-accent)!important}
+    .btn-primary{background:linear-gradient(135deg,#00ffb3,#00e5ff)!important;color:#050510!important;box-shadow:0 0 25px rgba(0,255,179,.3)!important}
+    .meta-val.accent{color:var(--clr-accent)!important}
+    .more-card-type{color:var(--clr-accent)!important}
+    .footer-copy span{color:var(--clr-accent)!important}
+    .section-label{color:var(--clr-accent)!important}
+    .section-label::before{background:var(--clr-accent)!important}
+    .tech-chip{color:var(--clr-accent)!important}
+  </style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<div class="cursor-glow" id="cursor"></div>
+<div class="orb" style="width:600px;height:600px;background:#00ffb3;top:-200px;left:-200px;animation-delay:-4s"></div>
+<div class="orb" style="width:400px;height:400px;background:#00e5ff;bottom:-100px;right:-100px;animation-delay:-9s"></div>
+<nav class="back-nav">
+  <a href="index.html" class="back-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Retour au portfolio</a>
+  <span class="nav-logo">MB.</span>
+</nav>
+<section class="proj-hero">
+  <div class="hero-bg" id="heroBg" style="background-image:url('https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1600&h=900&fit=crop&auto=format&q=80')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="proj-badge">Intelligence Artificielle</div>
+    <h1 class="proj-title">Cognito AI<br><span class="grad">Générateur de Contenu</span></h1>
+    <p class="proj-tagline">L'intelligence artificielle au service de votre créativité marketing.</p>
+    <div class="proj-hero-actions">
+      <a href="https://github.com/mamadoubarry/cognito-ai" target="_blank" rel="noopener" class="btn-primary">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" style="filter:none!important"/>Voir le code
+      </a>
+      <a href="#" class="btn-outline"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>Voir la démo</a>
+    </div>
+  </div>
+</section>
+<section class="proj-meta">
+  <div class="container"><div class="meta-grid">
+    <div class="meta-item reveal"><div class="meta-label">Durée</div><div class="meta-val">En cours</div></div>
+    <div class="meta-item reveal" style="transition-delay:.08s"><div class="meta-label">Équipe</div><div class="meta-val">Cognito Inc.</div></div>
+    <div class="meta-item reveal" style="transition-delay:.16s"><div class="meta-label">Rôle</div><div class="meta-val">Co-fondateur &amp; Lead Dev</div></div>
+    <div class="meta-item reveal" style="transition-delay:.24s"><div class="meta-label">Statut</div><div class="meta-val accent">Actif 🚀</div></div>
+    <div class="meta-item reveal" style="transition-delay:.32s"><div class="meta-label">Modèle</div><div class="meta-val">GPT-4 / DALL-E 3</div></div>
+  </div></div>
+</section>
+<section class="proj-about">
+  <div class="container"><div class="about-grid">
+    <div class="about-text reveal-left">
+      <div class="section-label">À propos du projet</div>
+      <h2>IA générative pour les <span class="grad">marketeurs modernes</span></h2>
+      <p>Cognito AI est une plateforme SaaS de génération de contenu propulsée par <strong>GPT-4</strong> et <strong>DALL-E 3</strong>. Développée au sein de <strong>Cognito Inc.</strong>, elle permet aux marketeurs et créateurs de générer du contenu optimisé SEO en quelques secondes.</p>
+      <p>L'architecture backend repose sur <strong>FastAPI</strong> (Python) pour des endpoints IA ultra-rapides, déployés sur <strong>AWS Lambda</strong> pour une scalabilité illimitée. Un système de <strong>cache intelligent</strong> sur Redis réduit les coûts API de 40%.</p>
+      <p>Le frontend <strong>Next.js 14</strong> utilise les Server Components pour une performance optimale. Un éditeur riche permet de modifier, régénérer et exporter le contenu en PDF, DOCX ou HTML directement depuis l'interface.</p>
+    </div>
+    <div class="reveal-right"><div class="tech-card"><h3>Stack Technique</h3><div class="tech-items">
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" style="filter:invert(1)" alt="Next.js"/>Next.js 14</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"/>Python</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI"/>FastAPI</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" style="filter:brightness(0) invert(1)" alt="AWS"/>AWS Lambda</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/>PostgreSQL</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis"/>Redis</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TS"/>TypeScript</span>
+    </div></div></div>
+  </div></div>
+</section>
+<section class="proj-features">
+  <div class="container">
+    <div class="features-header reveal"><div class="section-label">Fonctionnalités</div><h2>Ce que <span class="grad">Cognito AI</span> génère</h2></div>
+    <div class="features-grid">
+      <div class="feat-card reveal" style="transition-delay:.05s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div><div class="feat-title">Génération de texte GPT-4</div><div class="feat-desc">Articles de blog, posts réseaux sociaux, emails marketing, descriptions produits — contextualisés et optimisés SEO.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.1s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div><div class="feat-title">Images avec DALL-E 3</div><div class="feat-desc">Génération d'images haute résolution à partir de descriptions textuelles. Styles personnalisables et formats multiples.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.15s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><div class="feat-title">Optimisation SEO</div><div class="feat-desc">Analyse de mots-clés, score SEO en temps réel, méta-descriptions automatiques et suggestions de titres optimisés.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.2s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div class="feat-title">Export multi-format</div><div class="feat-desc">Exportation en PDF, DOCX, HTML ou Markdown. Mise en forme professionnelle avec logo et palette de marque.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.25s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="feat-title">Templates par secteur</div><div class="feat-desc">50+ templates pré-configurés par industrie : tech, e-commerce, santé, immobilier, restauration.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.3s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg></div><div class="feat-title">Historique &amp; versions</div><div class="feat-desc">Sauvegarde automatique, historique des générations, comparaison de versions et restauration en un clic.</div></div>
+    </div>
+  </div>
+</section>
+<section class="proj-screenshots">
+  <div class="container">
+    <div class="screenshots-header reveal"><div class="section-label">Aperçus</div><h2>Visuels du <span class="grad">projet</span></h2></div>
+    <div class="screenshots-grid">
+      <div class="screenshot-item reveal"><img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1200&h=650&fit=crop&auto=format&q=80" alt="Cognito AI"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.1s"><img src="https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?w=700&h=400&fit=crop&auto=format&q=80" alt="AI Interface"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.2s"><img src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=700&h=400&fit=crop&auto=format&q=80" alt="Code"/></div>
+    </div>
+  </div>
+</section>
+<section class="proj-more">
+  <div class="container">
+    <h2 class="reveal">Autres <span class="grad">projets</span></h2>
+    <div class="more-grid">
+      <a href="shopflow.html" class="more-card reveal" style="transition-delay:.05s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">E-Commerce</div><div class="more-card-title">ShopFlow — E-Commerce</div></div></a>
+      <a href="edunova.html" class="more-card reveal" style="transition-delay:.1s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1568585219057-9206080e6c74?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">EdTech</div><div class="more-card-title">EduNova — E-Learning</div></div></a>
+      <a href="fintrack.html" class="more-card reveal" style="transition-delay:.15s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">Mobile</div><div class="more-card-title">FinTrack — Finance Mobile</div></div></a>
+    </div>
+  </div>
+</section>
+<footer><div class="container"><div class="footer-inner"><div class="footer-copy">© 2024 <span>Mamadou Barry</span> — Cognito AI</div><a href="index.html" class="nav-logo" style="font-size:.95rem">MB.</a></div></div></footer>
+<script src="project.js"></script>
+</body>
+</html>

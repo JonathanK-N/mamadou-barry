@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>FinTrack — Mamadou Barry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="project.css"/>
+  <style>
+    :root{--clr-accent:#f59e0b;--clr-accent-glow:rgba(245,158,11,.35)}
+    .feat-card:hover{border-color:rgba(245,158,11,.3)!important}
+    .feat-icon{background:rgba(245,158,11,.1)!important;border-color:rgba(245,158,11,.2)!important}
+    .proj-badge{background:rgba(245,158,11,.1)!important;border-color:rgba(245,158,11,.3)!important;color:var(--clr-accent)!important}
+    .btn-primary{background:linear-gradient(135deg,#f59e0b,#ef4444)!important;box-shadow:0 0 25px rgba(245,158,11,.35)!important}
+    .meta-val.accent{color:var(--clr-accent)!important}
+    .more-card-type{color:var(--clr-accent)!important}
+    .footer-copy span{color:var(--clr-accent)!important}
+    .section-label{color:var(--clr-accent)!important}
+    .section-label::before{background:var(--clr-accent)!important}
+    ::-webkit-scrollbar-thumb{background:var(--clr-accent)}
+  </style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<div class="cursor-glow" id="cursor"></div>
+<div class="orb" style="width:550px;height:550px;background:#f59e0b;top:-150px;right:-150px;animation-delay:-5s"></div>
+<div class="orb" style="width:400px;height:400px;background:#ef4444;bottom:-100px;left:-100px;animation-delay:-10s"></div>
+<nav class="back-nav">
+  <a href="index.html" class="back-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Retour au portfolio</a>
+  <span class="nav-logo">MB.</span>
+</nav>
+<section class="proj-hero">
+  <div class="hero-bg" id="heroBg" style="background-image:url('https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1600&h=900&fit=crop&auto=format&q=80')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="proj-badge">Application Mobile</div>
+    <h1 class="proj-title">FinTrack<br><span class="grad">Gestion Financière Mobile</span></h1>
+    <p class="proj-tagline">Prenez le contrôle de vos finances personnelles, partout et en tout temps.</p>
+    <div class="proj-hero-actions">
+      <a href="https://github.com/mamadoubarry/fintrack" target="_blank" rel="noopener" class="btn-primary">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"/>Voir le code
+      </a>
+      <a href="#" class="btn-outline"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>Voir la démo</a>
+    </div>
+  </div>
+</section>
+<section class="proj-meta">
+  <div class="container"><div class="meta-grid">
+    <div class="meta-item reveal"><div class="meta-label">Durée</div><div class="meta-val">2 mois</div></div>
+    <div class="meta-item reveal" style="transition-delay:.08s"><div class="meta-label">Équipe</div><div class="meta-val">Solo</div></div>
+    <div class="meta-item reveal" style="transition-delay:.16s"><div class="meta-label">Rôle</div><div class="meta-val">Mobile &amp; Backend Dev</div></div>
+    <div class="meta-item reveal" style="transition-delay:.24s"><div class="meta-label">Statut</div><div class="meta-val accent">Livré ✓</div></div>
+    <div class="meta-item reveal" style="transition-delay:.32s"><div class="meta-label">Plateformes</div><div class="meta-val">iOS &amp; Android</div></div>
+  </div></div>
+</section>
+<section class="proj-about">
+  <div class="container"><div class="about-grid">
+    <div class="about-text reveal-left">
+      <div class="section-label">À propos du projet</div>
+      <h2>Finances personnelles <span class="grad">intelligentes</span> sur mobile</h2>
+      <p>FinTrack est une application mobile cross-platform développée avec <strong>React Native</strong> et <strong>Expo</strong>. Elle aide les utilisateurs à suivre leurs dépenses, gérer leur budget et atteindre leurs objectifs financiers avec des visualisations intuitives.</p>
+      <p>L'application fonctionne en <strong>mode hors ligne</strong> grâce à <strong>SQLite</strong> pour le stockage local, avec une synchronisation automatique vers le backend Node.js dès que la connexion est rétablie. Les graphiques sont alimentés par <strong>Victory Native</strong>.</p>
+      <p>Un système d'<strong>alertes intelligentes</strong> détecte les anomalies de dépenses et envoie des notifications push personnalisées. L'interface s'adapte à tous les écrans grâce à un système de tokens de design responsive.</p>
+    </div>
+    <div class="reveal-right"><div class="tech-card"><h3>Stack Technique</h3><div class="tech-items">
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React Native"/>React Native</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js"/>Node.js</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript"/>TypeScript</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite"/>SQLite</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" alt="Android"/>Android</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" alt="iOS"/>iOS</span>
+    </div></div></div>
+  </div></div>
+</section>
+<section class="proj-features">
+  <div class="container">
+    <div class="features-header reveal"><div class="section-label">Fonctionnalités</div><h2>Ce que <span class="grad">FinTrack</span> vous apporte</h2></div>
+    <div class="features-grid">
+      <div class="feat-card reveal" style="transition-delay:.05s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><div class="feat-title">Dashboard financier</div><div class="feat-desc">Vue synthétique de votre santé financière : soldes, revenus, dépenses du mois et évolution sur 12 mois.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.1s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><div class="feat-title">Suivi des dépenses</div><div class="feat-desc">Catégorisation automatique des dépenses (IA), ajout manuel ou par photo de reçu avec OCR intégré.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.15s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><div class="feat-title">Graphiques &amp; tendances</div><div class="feat-desc">Charts interactifs : camembert des catégories, courbe d'évolution, heatmap des dépenses par jour.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.2s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg></div><div class="feat-title">Alertes intelligentes</div><div class="feat-desc">Notifications push quand un budget est dépassé, détection d'anomalies et rappels d'objectifs personnalisés.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.25s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg></div><div class="feat-title">Synchronisation cloud</div><div class="feat-desc">Sync automatique entre appareils, backup sécurisé et restauration instantanée de toutes vos données.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.3s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="6" height="4" rx="1"/><rect x="9" y="3" width="6" height="4" rx="1"/><rect x="16" y="3" width="6" height="4" rx="1"/><path d="M4 7v14M12 7v14M20 7v14"/></svg></div><div class="feat-title">Mode hors ligne</div><div class="feat-desc">100% fonctionnel sans connexion grâce à SQLite local. Sync différée dès la reconnexion sans perte de données.</div></div>
+    </div>
+  </div>
+</section>
+<section class="proj-screenshots">
+  <div class="container">
+    <div class="screenshots-header reveal"><div class="section-label">Aperçus</div><h2>Visuels du <span class="grad">projet</span></h2></div>
+    <div class="screenshots-grid">
+      <div class="screenshot-item reveal"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1200&h=650&fit=crop&auto=format&q=80" alt="FinTrack Mobile"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.1s"><img src="https://images.unsplash.com/photo-1609921141835-710b7fa6e438?w=700&h=400&fit=crop&auto=format&q=80" alt="Finance"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.2s"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&h=400&fit=crop&auto=format&q=80" alt="Dashboard"/></div>
+    </div>
+  </div>
+</section>
+<section class="proj-more">
+  <div class="container">
+    <h2 class="reveal">Autres <span class="grad">projets</span></h2>
+    <div class="more-grid">
+      <a href="chatpulse.html" class="more-card reveal" style="transition-delay:.05s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1556157382-4e063bb26661?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">Temps réel</div><div class="more-card-title">ChatPulse — Messagerie</div></div></a>
+      <a href="shopflow.html" class="more-card reveal" style="transition-delay:.1s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">E-Commerce</div><div class="more-card-title">ShopFlow — E-Commerce</div></div></a>
+      <a href="taskforge.html" class="more-card reveal" style="transition-delay:.15s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">SaaS</div><div class="more-card-title">TaskForge — Gestion projets</div></div></a>
+    </div>
+  </div>
+</section>
+<footer><div class="container"><div class="footer-inner"><div class="footer-copy">© 2024 <span>Mamadou Barry</span> — FinTrack</div><a href="index.html" class="nav-logo" style="font-size:.95rem">MB.</a></div></div></footer>
+<script src="project.js"></script>
+</body>
+</html>

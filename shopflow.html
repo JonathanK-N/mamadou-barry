@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>ShopFlow — Mamadou Barry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="project.css"/>
+  <style>
+    :root{--clr-accent:#7c6fff;--clr-accent-glow:rgba(124,111,255,.35)}
+  </style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<div class="cursor-glow" id="cursor"></div>
+<div class="orb" style="width:600px;height:600px;background:#7c6fff;top:-200px;left:-200px"></div>
+<div class="orb" style="width:400px;height:400px;background:#00e5ff;bottom:-100px;right:-100px;animation-delay:-6s"></div>
+<nav class="back-nav">
+  <a href="index.html" class="back-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>Retour au portfolio</a>
+  <span class="nav-logo">MB.</span>
+</nav>
+<section class="proj-hero">
+  <div class="hero-bg" id="heroBg" style="background-image:url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&h=900&fit=crop&auto=format&q=80')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="proj-badge">E-Commerce</div>
+    <h1 class="proj-title">ShopFlow<br><span class="grad">Plateforme E-Commerce</span></h1>
+    <p class="proj-tagline">Une expérience d'achat fluide et performante, du catalogue au paiement sécurisé.</p>
+    <div class="proj-hero-actions">
+      <a href="https://github.com/mamadoubarry/shopflow" target="_blank" rel="noopener" class="btn-primary">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"/>Voir le code
+      </a>
+      <a href="#" class="btn-outline"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>Voir la démo</a>
+    </div>
+  </div>
+</section>
+<section class="proj-meta">
+  <div class="container"><div class="meta-grid">
+    <div class="meta-item reveal"><div class="meta-label">Durée</div><div class="meta-val">3 mois</div></div>
+    <div class="meta-item reveal" style="transition-delay:.08s"><div class="meta-label">Équipe</div><div class="meta-val">2 développeurs</div></div>
+    <div class="meta-item reveal" style="transition-delay:.16s"><div class="meta-label">Rôle</div><div class="meta-val">Lead Full Stack</div></div>
+    <div class="meta-item reveal" style="transition-delay:.24s"><div class="meta-label">Statut</div><div class="meta-val accent">Livré ✓</div></div>
+    <div class="meta-item reveal" style="transition-delay:.32s"><div class="meta-label">Année</div><div class="meta-val">2024</div></div>
+  </div></div>
+</section>
+<section class="proj-about">
+  <div class="container"><div class="about-grid">
+    <div class="about-text reveal-left">
+      <div class="section-label">À propos du projet</div>
+      <h2>Architecture <span class="grad">microservices</span> pour une boutique scalable</h2>
+      <p>ShopFlow est une plateforme e-commerce complète construite avec une <strong>architecture microservices</strong>. Elle permet aux marchands de gérer leur boutique en ligne avec un tableau de bord puissant, et aux clients de bénéficier d'une expérience d'achat intuitive.</p>
+      <p>Le projet intègre <strong>Stripe</strong> pour les paiements sécurisés, un système de panier en <strong>temps réel</strong> via WebSocket, et une gestion avancée des stocks avec notifications automatiques. L'infrastructure est déployée sur <strong>AWS</strong> avec EC2, S3 et RDS.</p>
+      <p>Le tableau de bord admin offre une vue complète : commandes, revenus, clients et performances des produits en temps réel.</p>
+    </div>
+    <div class="reveal-right"><div class="tech-card"><h3>Stack Technique</h3><div class="tech-items">
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" style="filter:invert(1)" alt="Next.js"/>Next.js</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js"/>Node.js</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/>PostgreSQL</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis"/>Redis</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" style="filter:brightness(0) invert(1)" alt="AWS"/>AWS</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"/>Docker</span>
+      <span class="tech-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TS"/>TypeScript</span>
+    </div></div></div>
+  </div></div>
+</section>
+<section class="proj-features">
+  <div class="container">
+    <div class="features-header reveal"><div class="section-label">Fonctionnalités</div><h2>Ce que <span class="grad">ShopFlow</span> permet</h2></div>
+    <div class="features-grid">
+      <div class="feat-card reveal" style="transition-delay:.05s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></div><div class="feat-title">Catalogue produits avancé</div><div class="feat-desc">Recherche full-text, filtres dynamiques, variantes produits et galeries d'images optimisées WebP.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.1s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg></div><div class="feat-title">Panier temps réel</div><div class="feat-desc">Synchronisation WebSocket instantanée — les changements de stock se reflètent en direct dans le panier.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.15s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div><div class="feat-title">Paiement Stripe sécurisé</div><div class="feat-desc">Stripe Checkout avec 3D Secure, Apple Pay, Google Pay et gestion automatisée des remboursements.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.2s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><div class="feat-title">Tableau de bord admin</div><div class="feat-desc">Analytics temps réel : revenus, commandes, clients actifs, taux de conversion et rapports CSV.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.25s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></div><div class="feat-title">Gestion des stocks</div><div class="feat-desc">Alertes de stock bas, gestion multi-entrepôt, historique des mouvements et réapprovisionnement automatisé.</div></div>
+      <div class="feat-card reveal" style="transition-delay:.3s"><div class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="feat-title">Notifications email</div><div class="feat-desc">Emails transactionnels via SendGrid : confirmation, expédition, livraison et relances panier abandonné.</div></div>
+    </div>
+  </div>
+</section>
+<section class="proj-screenshots">
+  <div class="container">
+    <div class="screenshots-header reveal"><div class="section-label">Aperçus</div><h2>Visuels du <span class="grad">projet</span></h2></div>
+    <div class="screenshots-grid">
+      <div class="screenshot-item reveal"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&h=650&fit=crop&auto=format&q=80" alt="ShopFlow Catalogue"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.1s"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&h=400&fit=crop&auto=format&q=80" alt="ShopFlow Dashboard"/></div>
+      <div class="screenshot-item reveal" style="transition-delay:.2s"><img src="https://images.unsplash.com/photo-1758522484646-c8694d1784fa?w=700&h=400&fit=crop&auto=format&q=80" alt="ShopFlow Paiement"/></div>
+    </div>
+  </div>
+</section>
+<section class="proj-more">
+  <div class="container">
+    <h2 class="reveal">Autres <span class="grad">projets</span></h2>
+    <div class="more-grid">
+      <a href="taskforge.html" class="more-card reveal" style="transition-delay:.05s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">SaaS</div><div class="more-card-title">TaskForge — Gestion de projets</div></div></a>
+      <a href="cognito-ai.html" class="more-card reveal" style="transition-delay:.1s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">IA</div><div class="more-card-title">Cognito AI — Générateur de contenu</div></div></a>
+      <a href="edunova.html" class="more-card reveal" style="transition-delay:.15s"><div class="more-card-img" style="background-image:url('https://images.unsplash.com/photo-1568585219057-9206080e6c74?w=600&h=300&fit=crop&auto=format')"></div><div class="more-card-body"><div class="more-card-type">EdTech</div><div class="more-card-title">EduNova — Plateforme e-learning</div></div></a>
+    </div>
+  </div>
+</section>
+<footer><div class="container"><div class="footer-inner"><div class="footer-copy">© 2024 <span>Mamadou Barry</span> — ShopFlow</div><a href="index.html" class="nav-logo" style="font-size:.95rem">MB.</a></div></div></footer>
+<script src="project.js"></script>
+</body>
+</html>
